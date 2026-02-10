@@ -2,7 +2,7 @@ import { FiSearch, FiUser, FiHeart, FiShoppingBag } from "react-icons/fi";
 
 export default function Header() {
   return (
-    <header className="w-full border-b bg-white">
+    <header className="w-full border-b bg-blue-700">
       {/* Top line */}
       <div className="max-w-7xl mx-auto flex justify-between items-center text-sm py-2 px-4">
         <span className="text-gray-600">Topshirish punktlari</span>
